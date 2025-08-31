@@ -1,0 +1,1621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Dogu!</title>
+    <meta name="description" content="A special birthday celebration for Dogu">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/gsap@3.9.0/dist/gsap.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <style>
+        :root {
+            /* Light Mode Colors */
+            --blush-pink: #f8d7da;
+            --lavender: #e2d4f0;
+            --mint-green: #d4edda;
+            --gold: #ffd700;
+            --light-pink: #fff0f3;
+            --text-color: #555;
+            --heading-color: #6d466b;
+            --bg-color: var(--light-pink);
+            --nav-bg: rgba(255, 255, 255, 0.9);
+            --card-bg: rgba(255, 255, 255, 0.9);
+            --section-bg: #ffffff;
+            --pink-50: #fdf2f8;
+            --pink-100: #fce7f3;
+            --toggle-btn: #6d466b;
+        }
+        
+        .dark-mode {
+            /* Cute Dark Mode Colors */
+            --blush-pink: #ff9bb3;
+            --lavender: #d8a8ff;
+            --mint-green: #a0e7c4;
+            --gold: #ffd166;
+            --light-pink: #1a1a2e;
+            --text-color: #f0e6ff;
+            --heading-color: #ff9bb3;
+            --bg-color: #1a1a2e;
+            --nav-bg: rgba(26, 26, 46, 0.9);
+            --card-bg: rgba(255, 182, 193, 0.15);
+            --section-bg: #252545;
+            --pink-50: #3a2e39;
+            --pink-100: #4a2e44;
+            --toggle-btn: #ff9bb3;
+            
+            background-image: radial-gradient(circle at 10% 20%, rgba(255, 155, 179, 0.1) 0%, rgba(255, 155, 179, 0.05) 90%);
+        }
+        
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            overflow-x: hidden;
+            transition: all 0.5s ease;
+            padding-top: 70px;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            color: var(--heading-color);
+        }
+        
+        .handwriting {
+            font-family: 'Dancing Script', cursive;
+        }
+        
+        .floral-border {
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23e2d4f0' fill-opacity='0.2' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+        
+        .dark-mode .floral-border {
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ff9bb3' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+        
+        /* Music Player Styles */
+        #music-player {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 70px;
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 155, 179, 0.2);
+            display: flex;
+            align-items: center;
+            padding: 0 20px;
+            z-index: 1000;
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        #music-player.minimized {
+            transform: translateY(-65px);
+        }
+        
+        #music-player .album-art {
+            width: 50px;
+            height: 50px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, var(--lavender) 0%, var(--blush-pink) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            color: white;
+            font-size: 20px;
+        }
+        
+        #music-player .song-info {
+            flex: 1;
+            min-width: 0;
+        }
+        
+        #music-player .song-title {
+            font-weight: bold;
+            font-size: 16px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            color: var(--heading-color);
+        }
+        
+        #music-player .song-artist {
+            font-size: 14px;
+            opacity: 0.8;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        
+        #music-player .controls {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin: 0 20px;
+        }
+        
+        #music-player .control-btn {
+            background: none;
+            border: none;
+            color: var(--heading-color);
+            font-size: 18px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        #music-player .control-btn:hover {
+            background: rgba(255, 155, 179, 0.1);
+            transform: scale(1.1);
+        }
+        
+        #music-player .play-pause {
+            background: linear-gradient(135deg, var(--lavender) 0%, var(--blush-pink) 100%);
+            color: white;
+            width: 45px;
+            height: 45px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        #music-player .play-pause:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+        }
+        
+        #music-player .minimize-btn {
+            background: none;
+            border: none;
+            color: var(--heading-color);
+            font-size: 20px;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        #music-player .minimize-btn:hover {
+            background: rgba(255, 155, 179, 0.1);
+            transform: rotate(180deg);
+        }
+        
+        #music-player .progress-container {
+            flex: 1;
+            max-width: 400px;
+            height: 5px;
+            background: rgba(255, 155, 179, 0.2);
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 0 20px;
+            cursor: pointer;
+        }
+        
+        #music-player .progress-bar {
+            height: 100%;
+            background: linear-gradient(to right, var(--lavender), var(--blush-pink));
+            border-radius: 10px;
+            width: 0%;
+            transition: width 0.1s ease;
+        }
+        
+        #music-player .time {
+            font-size: 14px;
+            color: var(--text-color);
+            min-width: 80px;
+            text-align: center;
+        }
+        
+        /* Rest of your styles... */
+        .sparkle {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            pointer-events: none;
+            animation: sparkle 1.5s ease-out infinite;
+            filter: drop-shadow(0 0 10px currentColor);
+            z-index: 999;
+            background: radial-gradient(circle, white 40%, transparent 60%);
+        }
+        
+        @keyframes sparkle {
+            0% { transform: scale(0) rotate(0deg); opacity: 0; }
+            20% { transform: scale(1.8) rotate(180deg); opacity: 1; }
+            50% { transform: scale(2.2) rotate(360deg); opacity: 0.9; }
+            80% { transform: scale(1.3) rotate(540deg); opacity: 0.6; }
+            100% { transform: scale(0) rotate(720deg); opacity: 0; }
+        }
+        
+        .star {
+            position: absolute;
+            width: 18px;
+            height: 18px;
+            pointer-events: none;
+            animation: float 4s ease-in-out infinite, pulse 2s infinite alternate;
+            filter: drop-shadow(0 0 15px currentColor);
+            z-index: 999;
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ffd700'%3E%3Cpath d='M12 .587l3.668 7.568 8.332 1.151-6.064 5.828 1.48 8.279-7.416-3.967-7.417 3.967 1.481-8.279-6.064-5.828 8.332-1.151z'/%3E%3C/svg%3E") no-repeat center;
+        }
+        
+        .dark-mode .star {
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ff9bb3'%3E%3Cpath d='M12 .587l3.668 7.568 8.332 1.151-6.064 5.828 1.48 8.279-7.416-3.967-7.417 3.967 1.481-8.279-6.064-5.828 8.332-1.151z'/%3E%3C/svg%3E") no-repeat center;
+        }
+        
+        @keyframes pulse {
+            0% { opacity: 0.7; transform: scale(0.9); }
+            100% { opacity: 1; transform: scale(1.3); }
+        }
+        
+        .glitter {
+            position: absolute;
+            width: 14px;
+            height: 14px;
+            pointer-events: none;
+            animation: glitter 2.5s ease-in-out infinite, float 5s ease-in-out infinite;
+            filter: drop-shadow(0 0 12px currentColor);
+            z-index: 999;
+            background: linear-gradient(45deg, rgba(255,215,0,0.9), rgba(255,255,255,0.9));
+            clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+        }
+        
+        .dark-mode .glitter {
+            background: linear-gradient(45deg, rgba(255,155,179,0.9), rgba(255,255,255,0.9));
+        }
+        
+        @keyframes glitter {
+            0% { transform: scale(0.4) rotate(0deg); opacity: 0; }
+            20% { transform: scale(1.4) rotate(45deg); opacity: 1; }
+            40% { transform: scale(1.1) rotate(90deg); opacity: 0.9; }
+            60% { transform: scale(1.6) rotate(135deg); opacity: 1; }
+            80% { transform: scale(0.9) rotate(180deg); opacity: 0.7; }
+            100% { transform: scale(0.4) rotate(225deg); opacity: 0; }
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-25px) rotate(10deg); }
+        }
+        
+        /* Cute Dark Mode Toggle Button */
+        .dark-mode-toggle {
+            background-color: var(--toggle-btn);
+            border: none;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .dark-mode-toggle:hover {
+            transform: scale(1.1) rotate(15deg);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .dark-mode .dark-mode-toggle {
+            box-shadow: 0 4px 15px rgba(255, 155, 179, 0.4);
+        }
+        
+        .dark-mode .dark-mode-toggle:hover {
+            box-shadow: 0 6px 20px rgba(255, 155, 179, 0.6);
+        }
+        
+        #sunIcon, #moonIcon {
+            transition: all 0.3s ease;
+        }
+        
+        /* Cute Dark Mode Cards */
+        .dark-mode .wish-card,
+        .dark-mode .memory-card,
+        .dark-mode .countdown-item {
+            background: rgba(255, 182, 193, 0.15);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 155, 179, 0.2);
+            box-shadow: 0 8px 32px rgba(255, 155, 179, 0.1);
+        }
+        
+        .dark-mode .wish-card:hover,
+        .dark-mode .memory-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(255, 155, 179, 0.2);
+            border: 1px solid rgba(255, 155, 179, 0.3);
+        }
+        
+        /* Cute Dark Mode Polaroid Effect */
+        .dark-mode .polaroid-effect {
+            background: rgba(255, 182, 193, 0.15);
+            border: 1px solid rgba(255, 155, 179, 0.2);
+            box-shadow: 0 4px 20px rgba(255, 155, 179, 0.1);
+        }
+        
+        /* Cute Dark Mode Buttons */
+        .dark-mode .btn-primary {
+            background: linear-gradient(135deg, var(--lavender) 0%, var(--blush-pink) 100%);
+            color: #1a1a2e;
+            box-shadow: 0 4px 15px rgba(255, 155, 179, 0.3);
+        }
+        
+        .dark-mode .btn-primary:hover {
+            box-shadow: 0 6px 20px rgba(255, 155, 179, 0.5);
+        }
+        
+        /* Cute Dark Mode Navbar */
+        .dark-mode nav {
+            background-color: rgba(26, 26, 46, 0.95);
+            border-bottom: 1px solid rgba(255, 155, 179, 0.2);
+        }
+        
+        .dark-mode .nav-link {
+            color: #f0e6ff;
+        }
+        
+        .dark-mode .nav-link:hover {
+            color: var(--blush-pink);
+        }
+        
+        .dark-mode .active-nav {
+            color: var(--blush-pink) !important;
+            border-bottom: 2px solid var(--blush-pink);
+        }
+        
+        /* Cute Dark Mode Footer */
+        .dark-mode footer {
+            background-color: rgba(26, 26, 46, 0.95);
+            border-top: 1px solid rgba(255, 155, 179, 0.2);
+        }
+        
+        /* Cute Dark Mode Hero Section */
+        .dark-mode .hero-section {
+            background: linear-gradient(135deg, rgba(255, 155, 179, 0.2) 0%, rgba(216, 168, 255, 0.2) 100%);
+        }
+        
+        /* Cute Dark Mode Scroll Down Arrow */
+        .dark-mode .scroll-down a {
+            color: var(--blush-pink);
+        }
+        
+        /* Sparkle Trail */
+        .sparkle-trail {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9998;
+            opacity: 0.9;
+            animation: trail-fade 0.8s forwards;
+            filter: drop-shadow(0 0 8px currentColor);
+            background: radial-gradient(circle, white 40%, transparent 60%);
+        }
+        
+        .dark-mode .sparkle-trail {
+            background: radial-gradient(circle, var(--blush-pink) 40%, transparent 60%);
+        }
+        
+        @keyframes trail-fade {
+            0% { opacity: 0.9; transform: scale(1); }
+            100% { opacity: 0; transform: scale(0.2); }
+        }
+        
+        /* Click Sparkles */
+        .click-sparkle {
+            position: absolute;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 1000;
+            animation: click-sparkle 1.2s ease-out forwards;
+            filter: drop-shadow(0 0 18px currentColor);
+            background: radial-gradient(circle, white 50%, transparent 70%);
+        }
+        
+        .dark-mode .click-sparkle {
+            background: radial-gradient(circle, var(--blush-pink) 50%, transparent 70%);
+        }
+        
+        @keyframes click-sparkle {
+            0% { transform: scale(0); opacity: 0; }
+            20% { transform: scale(2.5); opacity: 1; }
+            50% { transform: scale(2); opacity: 0.8; }
+            80% { transform: scale(0.8); opacity: 0.4; }
+            100% { transform: scale(0); opacity: 0; }
+        }
+        
+        /* Rest of your existing styles... */
+        .btn-primary {
+            background: linear-gradient(135deg, var(--lavender) 0%, var(--blush-pink) 100%);
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, rgba(248, 215, 218, 0.8) 0%, rgba(226, 212, 240, 0.8) 100%);
+        }
+        
+        .wish-card {
+            transition: all 0.3s ease;
+            background: var(--card-bg);
+            backdrop-filter: blur(5px);
+        }
+        
+        .wish-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .confetti {
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            background-color: #f00;
+            opacity: 0;
+        }
+        
+        .photo-frame {
+            border: 8px solid var(--card-bg);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transform: rotate(-2deg);
+        }
+        
+        .photo-frame:nth-child(even) {
+            transform: rotate(2deg);
+        }
+        
+        .photo-frame:hover {
+            transform: rotate(0deg) scale(1.05);
+            z-index: 10;
+        }
+        
+        .birthday-cake {
+            animation: floating 4s ease-in-out infinite;
+            filter: drop-shadow(0 10px 5px rgba(0, 0, 0, 0.1));
+        }
+        
+        .birthday-cake .candle-flame {
+            animation: flicker 1s ease-in-out infinite alternate;
+            transform-origin: bottom;
+        }
+        
+        @keyframes flicker {
+            0% { transform: scale(1); opacity: 0.8; }
+            100% { transform: scale(1.1); opacity: 1; }
+        }
+        
+        .scroll-down {
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+            40% {transform: translateY(-20px);}
+            60% {transform: translateY(-10px);}
+        }
+
+        .heart {
+            animation: heartbeat 1.5s ease-in-out infinite;
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            25% { transform: scale(1.1); }
+            50% { transform: scale(1); }
+            75% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        .memory-card {
+            transition: all 0.3s ease;
+            background: var(--card-bg);
+            backdrop-filter: blur(5px);
+        }
+
+        .memory-card:hover {
+            transform: translateY(-5px) rotate(2deg);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .countdown-item {
+            background: var(--card-bg);
+            backdrop-filter: blur(5px);
+        }
+
+        .polaroid-effect {
+            background: var(--card-bg);
+            padding: 15px 15px 40px 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transform: rotate(-1deg);
+        }
+
+        .polaroid-effect:nth-child(even) {
+            transform: rotate(1deg);
+        }
+
+        .polaroid-effect:hover {
+            transform: rotate(0deg) scale(1.05);
+        }
+
+        /* Custom Cursor Styles */
+        body {
+            cursor: none !important;
+            overflow-x: hidden;
+            margin: 0;
+            height: 100vh;
+        }
+        
+        .custom-cursor {
+            position: fixed;
+            width: 40px;
+            height: 40px;
+            pointer-events: none;
+            z-index: 9999;
+            background-image: url('https://pngimg.com/d/hello_kitty_PNG22.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            transform: translate(-5px, -5px);
+            transition: transform 0.1s ease;
+        }
+
+        .dark-mode .custom-cursor {
+            filter: hue-rotate(300deg) brightness(1.2);
+        }
+
+        /* Navbar */
+        nav {
+            background-color: var(--nav-bg);
+        }
+
+        /* Sections */
+        .bg-white {
+            background-color: var(--section-bg) !important;
+        }
+
+        .bg-pink-50 {
+            background-color: var(--pink-50) !important;
+        }
+
+        /* Text colors */
+        .text-gray-700 {
+            color: var(--text-color) !important;
+        }
+
+        .text-gray-600 {
+            color: var(--text-color) !important;
+            opacity: 0.9;
+        }
+
+        .text-gray-500 {
+            color: var(--text-color) !important;
+            opacity: 0.7;
+        }
+
+        .text-gray-400 {
+            color: var(--text-color) !important;
+            opacity: 0.6;
+        }
+
+        /* Borders */
+        .border-gray-200 {
+            border-color: rgba(255, 255, 255, 0.1) !important;
+        }
+
+        .dark-mode .border-gray-200 {
+            border-color: rgba(255, 155, 179, 0.2) !important;
+        }
+    </style>
+</head>
+<body class="floral-border min-h-screen">
+    <!-- Music Player -->
+    <div id="music-player" class="minimized">
+        <div class="album-art">
+            <i class="fas fa-music"></i>
+        </div>
+        <div class="song-info">
+            <div class="song-title">Select a song to play</div>
+            <div class="song-artist">Happy Birthday Celebration</div>
+        </div>
+        <div class="time" id="current-time">0:00</div>
+        <div class="progress-container" id="progress-container">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        <div class="time" id="duration">0:00</div>
+        <div class="controls">
+            <button class="control-btn" id="prev-btn">
+                <i class="fas fa-step-backward"></i>
+            </button>
+            <button class="control-btn play-pause" id="play-btn">
+                <i class="fas fa-play"></i>
+            </button>
+            <button class="control-btn" id="next-btn">
+                <i class="fas fa-step-forward"></i>
+            </button>
+        </div>
+        <button class="minimize-btn" id="minimize-btn">
+            <i class="fas fa-chevron-up"></i>
+        </button>
+    </div>
+
+    <!-- Floating Elements -->
+    <div id="floating-elements"></div>
+
+    <!-- Cute Dark Mode Toggle -->
+    <button id="darkModeToggle" class="fixed top-20 right-4 z-50 p-2 rounded-full shadow-lg focus:outline-none dark-mode-toggle" style="background-color: var(--toggle-btn);">
+        <svg id="sunIcon" class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" clip-rule="evenodd"></path>
+        </svg>
+        <svg id="moonIcon" class="w-6 h-6 text-white hidden" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+        </svg>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-40 bg-opacity-90 backdrop-filter backdrop-blur-sm shadow-sm" style="top: 70px;">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <span class="text-xl font-bold text-pink-600 handwriting">For Dogu</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link hover:text-pink-600 px-3 py-2 text-sm font-medium active-nav">Home</a>
+                    <a href="#message" class="nav-link hover:text-pink-600 px-3 py-2 text-sm font-medium">My Message</a>
+                    <a href="#memories" class="nav-link hover:text-pink-600 px-3 py-2 text-sm font-medium">Our Memories</a>
+                    <a href="#countdown" class="nav-link hover:text-pink-600 px-3 py-2 text-sm font-medium">Countdown</a>
+                    <a href="#wishes" class="nav-link hover:text-pink-600 px-3 py-2 text-sm font-medium">Birthday Wishes</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobileMenuButton" class="hover:text-pink-600 focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobileMenu" class="md:hidden hidden shadow-lg">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="block px-3 py-2 rounded-md text-base font-medium hover:text-pink-600 hover:bg-pink-50">Home</a>
+                <a href="#message" class="block px-3 py-2 rounded-md text-base font-medium hover:text-pink-600 hover:bg-pink-50">My Message</a>
+                <a href="#memories" class="block px-3 py-2 rounded-md text-base font-medium hover:text-pink-600 hover:bg-pink-50">Our Memories</a>
+                <a href="#countdown" class="block px-3 py-2 rounded-md text-base font-medium hover:text-pink-600 hover:bg-pink-50">Countdown</a>
+                <a href="#wishes" class="block px-3 py-2 rounded-md text-base font-medium hover:text-pink-600 hover:bg-pink-50">Birthday Wishes</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero-section min-h-screen flex items-center justify-center relative overflow-hidden pt-16">
+        <div class="absolute inset-0 z-0">
+            <div id="particles-js" class="w-full h-full"></div>
+        </div>
+        <div class="container mx-auto px-6 z-10">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="md:w-1/2 text-center md:text-left mb-10 md:mb-0" data-aos="fade-right">
+                    <h1 class="text-5xl md:text-7xl font-bold text-pink-600 mb-6 handwriting">Happy Birthday, <span class="text-purple-600">Dogu!</span></h1>
+                    <p class="text-xl md:text-2xl mb-8">On your special day, I wanted to create something as unique and wonderful as you are. This is just a small way to show how much you mean to me.</p>
+                    <div class="flex flex-col sm:flex-row justify-center md:justify-start space-y-4 sm:space-y-0 sm:space-x-4">
+                        <a href="#message" class="btn-primary text-white font-bold py-3 px-8 rounded-full text-lg inline-flex items-center justify-center transition duration-300">
+                            <span>Read My Message</span>
+                            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
+                            </svg>
+                        </a>
+                        <button id="sparkleBtn" class="bg-white text-pink-600 font-bold py-3 px-8 rounded-full text-lg inline-flex items-center justify-center border border-pink-200 hover:bg-pink-50 transition duration-300">
+                            <span>Make It Sparkle!</span>
+                            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center" data-aos="fade-left">
+                    <div class="relative birthday-cake">
+                        <svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Cake plate -->
+                            <ellipse cx="200" cy="350" rx="120" ry="20" fill="#f0f0f0" />
+                            <ellipse cx="200" cy="340" rx="100" ry="10" fill="#e6e6e6" />
+                            
+                            <!-- Cake layers -->
+                            <rect x="100" y="220" width="200" height="80" rx="10" fill="#f8d7da" />
+                            <rect x="120" y="180" width="160" height="40" rx="8" fill="#e2d4f0" />
+                            <rect x="140" y="150" width="120" height="30" rx="6" fill="#d4edda" />
+                            
+                            <!-- Frosting details -->
+                            <path d="M100 220 Q150 200 200 220 Q250 200 300 220" stroke="#ffffff" stroke-width="4" fill="none" />
+                            <path d="M120 180 Q160 160 200 180 Q240 160 280 180" stroke="#ffffff" stroke-width="3" fill="none" />
+                            <path d="M140 150 Q170 140 200 150 Q230 140 260 150" stroke="#ffffff" stroke-width="2" fill="none" />
+                            
+                            <!-- Candles -->
+                            <rect x="180" y="100" width="10" height="50" fill="#ffd700" />
+                            <rect x="210" y="100" width="10" height="50" fill="#ffd700" />
+                            
+                            <!-- Candle flames -->
+                            <g class="candle-flame">
+                                <path d="M185 90 Q190 70 195 90 Q190 100 185 90" fill="#ff9900" />
+                                <path d="M215 90 Q220 70 225 90 Q220 100 215 90" fill="#ff9900" />
+                            </g>
+                            
+                            <!-- Decorative flowers -->
+                            <circle cx="150" cy="240" r="8" fill="#ff69b4" />
+                            <circle cx="250" cy="240" r="8" fill="#ff69b4" />
+                            <circle cx="170" cy="200" r="6" fill="#9370db" />
+                            <circle cx="230" cy="200" r="6" fill="#9370db" />
+                            
+                            <!-- "Dogu" text on cake -->
+                            <text x="200" y="200" font-family="'Dancing Script', cursive" font-size="24" fill="#6d466b" text-anchor="middle">Dogu</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-10 left-0 right-0 flex justify-center scroll-down">
+            <a href="#message" class="text-pink-600 hover:text-purple-600">
+                <svg class="w-8 h-8 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Personal Message Section -->
+    <section id="message" class="py-20 relative overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-pink-600 mb-4">For You, Dogu</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-pink-400 to-purple-400 mx-auto"></div>
+            </div>
+            
+            <div class="max-w-3xl mx-auto rounded-xl shadow-lg p-8 md:p-12" data-aos="zoom-in">
+                <div class="text-center mb-8">
+                    <svg class="w-16 h-16 mx-auto text-pink-500 heart" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"></path>
+                    </svg>
+                </div>
+                <div class="space-y-6 text-lg">
+                    <p class="text-center font-medium">My Dearest Dogu,</p>
+                    
+                    <p>On your special day, I want you to know how incredibly amazing you are. Your smile brightens my darkest days, your laughter is my favorite melody, and your presence makes life so much more beautiful.</p>
+                    
+                    <p>You're the kind of person who makes ordinary moments feel magical. Whether we're having deep conversations or sitting in comfortable silence, every second with you is a gift I cherish.</p>
+                    
+                    <p class="text-center font-medium handwriting text-2xl text-purple-600">"To the world you may be one person, but to me, you are the world."</p>
+                    
+                    <p>I hope this birthday brings you as much joy as you bring to everyone around you. May all your dreams take flight this year, and may you always remember how loved you are.</p>
+                    
+                    <p class="text-right font-medium">With all my heart,<br>[Your Name]</p>
+                </div>
+                
+                <div class="mt-10 text-center">
+                    <button id="confettiBtn" class="btn-primary text-white font-bold py-3 px-8 rounded-full text-lg inline-flex items-center justify-center transition duration-300">
+                        <span>Celebrate!</span>
+                        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+<section id="playlist" style="text-align: center; padding: 50px 20px; background: #fef9ff;">
+  <h2 style="font-size: 2em; margin-bottom: 20px;">🎶 Our Playlist 🎶</h2>
+  <p style="margin-bottom: 20px; font-size: 1.1em;">
+    These songs always make me think of you 💜
+  </p>
+
+  <!-- Replace with your YouTube playlist link -->
+  <iframe width="100%" height="400" 
+          src="https://youtube.com/playlist?list=PLLySrjUDb0el34jaf5ADZ9igGPrVMlW4e&feature=shared" 
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+  </iframe>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Memories Section -->
+    <section id="memories" class="py-20 relative overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-pink-600 mb-4">Our Special Moments</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-pink-400 to-purple-400 mx-auto"></div>
+                <p class="text-xl mt-6 max-w-2xl mx-auto">A collection of memories that mean the world to me</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Memory 1 -->
+                <div class="memory-card rounded-xl p-6 shadow-md" data-aos="flip-left">
+                    <div class="polaroid-effect">
+                        <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Special moment" class="w-full h-64 object-cover rounded-lg">
+                        <p class="text-center mt-4 handwriting text-xl">That time we laughed until we cried</p>
+                    </div>
+                </div>
+                
+                <!-- Memory 2 -->
+                <div class="memory-card rounded-xl p-6 shadow-md" data-aos="flip-left" data-aos-delay="100">
+                    <div class="polaroid-effect">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Special moment" class="w-full h-64 object-cover rounded-lg">
+                        <p class="text-center mt-4 handwriting text-xl">Your smile that lights up my world</p>
+                    </div>
+                </div>
+                
+                <!-- Memory 3 -->
+                <div class="memory-card rounded-xl p-6 shadow-md" data-aos="flip-left" data-aos-delay="200">
+                    <div class="polaroid-effect">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Special moment" class="w-full h-64 object-cover rounded-lg">
+                        <p class="text-center mt-4 handwriting text-xl">When you made an ordinary day extraordinary</p>
+                    </div>
+                </div>
+                
+                <!-- Memory 4 -->
+                <div class="memory-card rounded-xl p-6 shadow-md" data-aos="flip-left" data-aos-delay="300">
+                    <div class="polaroid-effect">
+                        <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Special moment" class="w-full h-64 object-cover rounded-lg">
+                        <p class="text-center mt-4 handwriting text-xl">Your adventurous spirit inspires me</p>
+                    </div>
+                </div>
+                
+                <!-- Memory 5 -->
+                <div class="memory-card rounded-xl p-6 shadow-md" data-aos="flip-left" data-aos-delay="400">
+                    <div class="polaroid-effect">
+                        <img src="https://images.unsplash.com/photo-1496345875659-11f7dd282d1d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Special moment" class="w-full h-64 object-cover rounded-lg">
+                        <p class="text-center mt-4 handwriting text-xl">The way you see beauty in everything</p>
+                    </div>
+                </div>
+                
+                <!-- Memory 6 -->
+                <div class="memory-card rounded-xl p-6 shadow-md" data-aos="flip-left" data-aos-delay="500">
+                    <div class="polaroid-effect">
+                        <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Special moment" class="w-full h-64 object-cover rounded-lg">
+                        <p class="text-center mt-4 handwriting text-xl">Your strength amazes me every day</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Countdown Section -->
+    <section id="countdown" class="py-20 relative overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-pink-600 mb-4">Countdown to Your Day</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-pink-400 to-purple-400 mx-auto"></div>
+                <p class="text-xl mt-6 max-w-2xl mx-auto">Celebrating every moment until your special day</p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div class="countdown-item rounded-xl p-6 shadow-md text-center" data-aos="fade-up">
+                        <div class="text-5xl font-bold text-purple-600" id="countdown-days">0</div>
+                        <div class="mt-2">Days</div>
+                    </div>
+                    <div class="countdown-item rounded-xl p-6 shadow-md text-center" data-aos="fade-up" data-aos-delay="100">
+                        <div class="text-5xl font-bold text-pink-600" id="countdown-hours">0</div>
+                        <div class="mt-2">Hours</div>
+                    </div>
+                    <div class="countdown-item rounded-xl p-6 shadow-md text-center" data-aos="fade-up" data-aos-delay="200">
+                        <div class="text-5xl font-bold text-purple-600" id="countdown-minutes">0</div>
+                        <div class="mt-2">Minutes</div>
+                    </div>
+                    <div class="countdown-item rounded-xl p-6 shadow-md text-center" data-aos="fade-up" data-aos-delay="300">
+                        <div class="text-5xl font-bold text-pink-600" id="countdown-seconds">0</div>
+                        <div class="mt-2">Seconds</div>
+                    </div>
+                </div>
+                
+                <div class="mt-16 text-center" data-aos="fade-up">
+                    <h3 class="text-2xl font-bold text-purple-600 mb-6">Why This Countdown Matters</h3>
+                    <div class="max-w-2xl mx-auto rounded-xl shadow-lg p-8">
+                        <p class="text-lg">Because every second until your birthday is a chance for me to appreciate you even more. This countdown isn't just to your special day - it's to all the wonderful moments we'll share in the coming year.</p>
+                        <div class="mt-6">
+                            <svg class="w-12 h-12 mx-auto text-pink-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Birthday Wishes Section -->
+    <section id="wishes" class="py-20 relative overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-pink-600 mb-4">Birthday Wishes For You</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-pink-400 to-purple-400 mx-auto"></div>
+                <p class="text-xl mt-6 max-w-2xl mx-auto">All the wonderful things I wish for you this year</p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8">
+                <!-- Wish 1 -->
+                <div class="wish-card rounded-xl p-6 shadow-md" data-aos="fade-up">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-pink-100 rounded-full p-3 mr-4">
+                            <svg class="w-6 h-6 text-pink-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path>
+                            </svg>
+                        </div>
+                        <h4 class="text-lg font-bold">Endless Joy</h4>
+                    </div>
+                    <p class="">I wish for your days to be filled with laughter that comes from deep within your soul, and moments of pure, unadulterated happiness.</p>
+                </div>
+                
+                <!-- Wish 2 -->
+                <div class="wish-card rounded-xl p-6 shadow-md" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-purple-100 rounded-full p-3 mr-4">
+                            <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path>
+                            </svg>
+                        </div>
+                        <h4 class="text-lg font-bold">Amazing Adventures</h4>
+                    </div>
+                    <p class="">May this year bring you journeys to places that take your breath away, and experiences that expand your horizons.</p>
+                </div>
+                
+                <!-- Wish 3 -->
+                <div class="wish-card rounded-xl p-6 shadow-md" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-blue-100 rounded-full p-3 mr-4">
+                            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                            </svg>
+                        </div>
+                        <h4 class="text-lg font-bold">Dreams Come True</h4>
+                    </div>
+                    <p class="">I wish for all your dreams - both the ones you've shared and those you keep close to your heart - to find their way to reality.</p>
+                </div>
+                
+                <!-- Wish 4 -->
+                <div class="wish-card rounded-xl p-6 shadow-md" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex items-center mb-4">
+                        <div class="bg-yellow-100 rounded-full p-3 mr-4">
+                            <svg class="w-6 h-6 text-yellow-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin='round' stroke-width='2' d='M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z' />
+                            </svg>
+                        </div>
+                        <h4 class="text-lg font-bold">Boundless Love</h4>
+                    </div>
+                    <p class="">May you always feel surrounded by love - from those near and far, and most importantly, from within yourself.</p>
+                </div>
+            </div>
+            
+            <div class="mt-16 text-center" data-aos="fade-up">
+                <div class="max-w-2xl mx-auto rounded-xl shadow-lg p-8">
+                    <h3 class="text-2xl font-bold text-purple-600 mb-6">My Greatest Wish For You</h3>
+                    <p class="text-lg">Above all else, I wish for you to see yourself through my eyes - to recognize the incredible, beautiful, talented, and wonderful person that you truly are. May this year help you realize just how special you are to me and to everyone lucky enough to know you.</p>
+                    <div class="mt-6">
+                        <svg class="w-12 h-12 mx-auto text-pink-500 heart" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-gray-200">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col items-center">
+                <div class="mb-6">
+                    <span class="text-2xl font-bold text-pink-600 handwriting">Happy Birthday Dogu!</span>
+                </div>
+                <p class="text-sm text-center">Made with love for someone very special</p>
+                <p class="text-xs mt-2">@ Your Name - A gift from the heart</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Confetti Container -->
+    <div id="confetti-container" class="fixed inset-0 pointer-events-none z-50 overflow-hidden"></div>
+
+    <!-- Audio Element -->
+    <audio id="birthdayAudio"></audio>
+
+    <script>
+        // Initialize AOS animations
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Music Player Functionality
+        const musicPlayer = document.getElementById('music-player');
+        const minimizeBtn = document.getElementById('minimize-btn');
+        const playBtn = document.getElementById('play-btn');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+        const progressContainer = document.getElementById('progress-container');
+        const progressBar = document.getElementById('progress-bar');
+        const currentTimeEl = document.getElementById('current-time');
+        const durationEl = document.getElementById('duration');
+        const songTitle = document.querySelector('.song-title');
+        const songArtist = document.querySelector('.song-artist');
+        const audio = document.getElementById('birthdayAudio');
+
+        // Song list - Replace with your own songs
+        const songs = [
+            {
+                title: 'Happy Birthday',
+                artist: 'Birthday Song',
+                src: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3'
+            },
+            {
+                title: 'Celebration Time',
+                artist: 'Party Music',
+                src: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3'
+            },
+            {
+                title: 'Joyful Moments',
+                artist: 'Happy Tunes',
+                src: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3'
+            }
+        ];
+
+        // Keep track of song
+        let songIndex = 0;
+        let isPlaying = false;
+
+        // Initialize
+        function loadSong(song) {
+            songTitle.textContent = song.title;
+            songArtist.textContent = song.artist;
+            audio.src = song.src;
+            
+            // Reset progress
+            progressBar.style.width = '0%';
+            currentTimeEl.textContent = '0:00';
+        }
+
+        // Play song
+        function playSong() {
+            isPlaying = true;
+            playBtn.classList.replace('fa-play', 'fa-pause');
+            playBtn.setAttribute('title', 'Pause');
+            audio.play();
+            
+            // Show music player if minimized
+            musicPlayer.classList.remove('minimized');
+            minimizeBtn.querySelector('i').classList.replace('fa-chevron-down', 'fa-chevron-up');
+        }
+
+        // Pause song
+        function pauseSong() {
+            isPlaying = false;
+            playBtn.classList.replace('fa-pause', 'fa-play');
+            playBtn.setAttribute('title', 'Play');
+            audio.pause();
+        }
+
+        // Previous song
+        function prevSong() {
+            songIndex--;
+            if (songIndex < 0) {
+                songIndex = songs.length - 1;
+            }
+            loadSong(songs[songIndex]);
+            if (isPlaying) playSong();
+        }
+
+        // Next song
+        function nextSong() {
+            songIndex++;
+            if (songIndex > songs.length - 1) {
+                songIndex = 0;
+            }
+            loadSong(songs[songIndex]);
+            if (isPlaying) playSong();
+        }
+
+        // Update progress bar
+        function updateProgress(e) {
+            if (isPlaying) {
+                const { duration, currentTime } = e.srcElement;
+                // Update progress bar width
+                const progressPercent = (currentTime / duration) * 100;
+                progressBar.style.width = `${progressPercent}%`;
+                // Calculate display for duration
+                const durationMinutes = Math.floor(duration / 60);
+                let durationSeconds = Math.floor(duration % 60);
+                if (durationSeconds < 10) {
+                    durationSeconds = `0${durationSeconds}`;
+                }
+                // Avoid NaN for a blank audio field
+                if (durationSeconds) {
+                    durationEl.textContent = `${durationMinutes}:${durationSeconds}`;
+                }
+                // Calculate display for current time
+                const currentMinutes = Math.floor(currentTime / 60);
+                let currentSeconds = Math.floor(currentTime % 60);
+                if (currentSeconds < 10) {
+                    currentSeconds = `0${currentSeconds}`;
+                }
+                currentTimeEl.textContent = `${currentMinutes}:${currentSeconds}`;
+            }
+        }
+
+        // Set progress bar
+        function setProgress(e) {
+            const width = this.clientWidth;
+            const clickX = e.offsetX;
+            const duration = audio.duration;
+            audio.currentTime = (clickX / width) * duration;
+        }
+
+        // Event Listeners for music player
+        minimizeBtn.addEventListener('click', () => {
+            musicPlayer.classList.toggle('minimized');
+            const icon = minimizeBtn.querySelector('i');
+            if (musicPlayer.classList.contains('minimized')) {
+                icon.classList.replace('fa-chevron-up', 'fa-chevron-down');
+            } else {
+                icon.classList.replace('fa-chevron-down', 'fa-chevron-up');
+            }
+        });
+
+        playBtn.addEventListener('click', () => (isPlaying ? pauseSong() : playSong()));
+        prevBtn.addEventListener('click', prevSong);
+        nextBtn.addEventListener('click', nextSong);
+        audio.addEventListener('timeupdate', updateProgress);
+        audio.addEventListener('ended', nextSong);
+        progressContainer.addEventListener('click', setProgress);
+
+        // Load first song
+        loadSong(songs[songIndex]);
+
+        // Cute Dark Mode Toggle
+        const darkModeToggle = document.getElementById('darkModeToggle');
+        const sunIcon = document.getElementById('sunIcon');
+        const moonIcon = document.getElementById('moonIcon');
+        
+        // Check for saved user preference or use system preference
+        if (localStorage.getItem('darkMode') === 'enabled' || 
+            (!localStorage.getItem('darkMode') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            enableDarkMode();
+        }
+        
+        darkModeToggle.addEventListener('click', () => {
+            if (document.body.classList.contains('dark-mode')) {
+                disableDarkMode();
+            } else {
+                enableDarkMode();
+            }
+        });
+        
+        function enableDarkMode() {
+            document.body.classList.add('dark-mode');
+            sunIcon.classList.add('hidden');
+            moonIcon.classList.remove('hidden');
+            localStorage.setItem('darkMode', 'enabled');
+            createSparkleBurst(30, 'var(--blush-pink)');
+        }
+        
+        function disableDarkMode() {
+            document.body.classList.remove('dark-mode');
+            sunIcon.classList.remove('hidden');
+            moonIcon.classList.add('hidden');
+            localStorage.setItem('darkMode', 'disabled');
+            createSparkleBurst(30, 'var(--gold)');
+        }
+
+        // Create floating elements (stars, sparkles, glitter)
+        function createFloatingElements() {
+            const container = document.getElementById('floating-elements');
+            const types = ['sparkle', 'star', 'glitter'];
+            const colors = ['#ffd700', '#ff69b4', '#9370db', '#e2d4f0'];
+            
+            for (let i = 0; i < 50; i++) {
+                const type = types[Math.floor(Math.random() * types.length)];
+                const element = document.createElement('div');
+                element.className = type;
+                element.style.left = Math.random() * 100 + 'vw';
+                element.style.top = Math.random() * 100 + 'vh';
+                element.style.animationDelay = Math.random() * 5 + 's';
+                
+                if (type === 'sparkle') {
+                    const color = colors[Math.floor(Math.random() * colors.length)];
+                    element.style.color = color;
+                    element.style.backgroundColor = color;
+                }
+                
+                if (type === 'glitter') {
+                    const color1 = colors[Math.floor(Math.random() * colors.length)];
+                    const color2 = colors[Math.floor(Math.random() * colors.length)];
+                    element.style.background = `linear-gradient(45deg, ${color1}, ${color2})`;
+                }
+                
+                container.appendChild(element);
+            }
+        }
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobileMenuButton');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking on a link
+        const mobileMenuLinks = document.querySelectorAll('#mobileMenu a');
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Confetti button
+        const confettiBtn = document.getElementById('confettiBtn');
+        confettiBtn.addEventListener('click', () => {
+            createConfetti();
+            // Start playing music when Celebrate is clicked
+            playSong();
+        });
+
+        // Sparkle button
+        const sparkleBtn = document.getElementById('sparkleBtn');
+        sparkleBtn.addEventListener('click', () => {
+            createSparkleBurst(50, document.body.classList.contains('dark-mode') ? 'var(--blush-pink)' : 'var(--gold)');
+        });
+
+        // Sparkle burst effect
+        function createSparkleBurst(count, color) {
+            const container = document.getElementById('floating-elements');
+            
+            for (let i = 0; i < count; i++) {
+                const sparkle = document.createElement('div');
+                sparkle.className = 'sparkle';
+                sparkle.style.left = Math.random() * 100 + 'vw';
+                sparkle.style.top = Math.random() * 100 + 'vh';
+                sparkle.style.animation = 'sparkle 1.5s ease-out';
+                sparkle.style.color = color;
+                sparkle.style.backgroundColor = color;
+                
+                container.appendChild(sparkle);
+                
+                setTimeout(() => {
+                    sparkle.remove();
+                }, 1500);
+            }
+        }
+
+        // Confetti effect
+        function createConfetti() {
+            const container = document.getElementById('confetti-container');
+            container.innerHTML = '';
+            
+            for (let i = 0; i < 200; i++) {
+                const confetti = document.createElement('div');
+                confetti.className = 'confetti';
+                confetti.style.left = Math.random() * 100 + 'vw';
+                confetti.style.backgroundColor = document.body.classList.contains('dark-mode') ? 
+                    `hsl(${Math.random() * 60 + 300}, 100%, 70%)` : // Pink/purple range in dark mode
+                    `hsl(${Math.random() * 360}, 100%, 50%)`; // Full color range in light mode
+                confetti.style.width = Math.random() * 10 + 5 + 'px';
+                confetti.style.height = Math.random() * 10 + 5 + 'px';
+                
+                const animation = confetti.animate([
+                    { transform: `translateY(-10vh) rotate(0deg)`, opacity: 1 },
+                    { transform: `translateY(${window.innerHeight}px) rotate(${Math.random() * 360}deg)`, opacity: 0 }
+                ], {
+                    duration: Math.random() * 3000 + 2000,
+                    easing: 'cubic-bezier(0.1, 0.8, 0.9, 1)'
+                });
+                
+                container.appendChild(confetti);
+                
+                animation.onfinish = () => {
+                    confetti.remove();
+                };
+            }
+        }
+
+        // Countdown timer
+        function updateCountdown() {
+            // Set the birthday date (month , date)
+            const birthday = new Date(new Date().getFullYear(), 10, 9); // Change to Dogu's birthday
+            const now = new Date();
+            
+            // If birthday has passed this year, set for next year
+            if (now > birthday) {
+                birthday.setFullYear(birthday.getFullYear() + 1);
+            }
+            
+            const diff = birthday - now;
+            
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+            
+            document.getElementById('countdown-days').textContent = days;
+            document.getElementById('countdown-hours').textContent = hours;
+            document.getElementById('countdown-minutes').textContent = minutes;
+            document.getElementById('countdown-seconds').textContent = seconds;
+        }
+
+        // Initialize countdown and update every second
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+        // Initialize floating elements
+        createFloatingElements();
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Active nav link highlighting
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+        
+        window.addEventListener('scroll', () => {
+            let current = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                
+                if (pageYOffset >= sectionTop - 300) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active-nav');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active-nav');
+                }
+            });
+        });
+
+        // Create custom cursor
+        document.addEventListener('DOMContentLoaded', () => {
+            // Hello Kitty Cursor
+            const cursor = document.createElement('div');
+            cursor.className = 'custom-cursor';
+            document.body.appendChild(cursor);
+            
+            // Sparkle Trail Array
+            const sparkles = [];
+            const sparkleCount = 15; // Number of trail particles
+            
+            // Move cursor
+            document.addEventListener('mousemove', (e) => {
+                // Update Hello Kitty position
+                cursor.style.left = `${e.clientX}px`;
+                cursor.style.top = `${e.clientY}px`;
+                
+                // Create sparkle trail
+                const sparkle = document.createElement('div');
+                sparkle.className = 'sparkle-trail';
+                sparkle.style.left = `${e.clientX + (Math.random() * 10 - 5)}px`;
+                sparkle.style.top = `${e.clientY + (Math.random() * 10 - 5)}px`;
+                sparkle.style.color = document.body.classList.contains('dark-mode') ? 'var(--blush-pink)' : 'gold';
+                
+                document.body.appendChild(sparkle);
+                
+                // Remove oldest sparkle if we have too many
+                sparkles.push(sparkle);
+                if (sparkles.length > sparkleCount) {
+                    const oldSparkle = sparkles.shift();
+                    if (oldSparkle && oldSparkle.parentNode) {
+                        oldSparkle.parentNode.removeChild(oldSparkle);
+                    }
+                }
+                
+                // Auto-remove sparkles after animation
+                setTimeout(() => {
+                    if (sparkle.parentNode) {
+                        sparkle.parentNode.removeChild(sparkle);
+                    }
+                }, 800);
+            });
+            
+            // Click effect - Hello Kitty bounces and creates sparkles
+            document.addEventListener('click', () => {
+                cursor.style.transform = 'translate(-5px, -5px) scale(0.8)';
+                setTimeout(() => { 
+                    cursor.style.transform = 'translate(-5px, -5px) scale(1)'; 
+                }, 100);
+                
+                // Create click sparkles
+                for (let i = 0; i < 15; i++) {
+                    setTimeout(() => {
+                        const clickSparkle = document.createElement('div');
+                        clickSparkle.className = 'click-sparkle';
+                        clickSparkle.style.left = `${parseInt(cursor.style.left) + (Math.random() * 40 - 20)}px`;
+                        clickSparkle.style.top = `${parseInt(cursor.style.top) + (Math.random() * 40 - 20)}px`;
+                        clickSparkle.style.color = document.body.classList.contains('dark-mode') ? 'var(--blush-pink)' : 'gold';
+                        document.body.appendChild(clickSparkle);
+                        
+                        setTimeout(() => {
+                            if (clickSparkle.parentNode) {
+                                clickSparkle.parentNode.removeChild(clickSparkle);
+                            }
+                        }, 1200);
+                    }, i * 50);
+                }
+            });
+        });
+
+        // Load particles.js if available
+        if (typeof particlesJS !== 'undefined') {
+            particlesJS('particles-js', {
+                "particles": {
+                    "number": {
+                        "value": 80,
+                        "density": {
+                            "enable": true,
+                            "value_area": 800
+                        }
+                    },
+                    "color": {
+                        "value": ["#f8d7da", "#e2d4f0", "#d4edda", "#ffd700"]
+                    },
+                    "shape": {
+                        "type": ["circle", "triangle", "star"],
+                        "stroke": {
+                            "width": 0,
+                            "color": "#000000"
+                        },
+                        "polygon": {
+                            "nb_sides": 5
+                        }
+                    },
+                    "opacity": {
+                        "value": 0.5,
+                        "random": false,
+                        "anim": {
+                            "enable": false,
+                            "speed": 1,
+                            "opacity_min": 0.1,
+                            "sync": false
+                        }
+                    },
+                    "size": {
+                        "value": 3,
+                        "random": true,
+                        "anim": {
+                            "enable": false,
+                            "speed": 40,
+                            "size_min": 0.1,
+                            "sync": false
+                        }
+                    },
+                    "line_linked": {
+                        "enable": true,
+                        "distance": 150,
+                        "color": "#e2d4f0",
+                        "opacity": 0.4,
+                        "width": 1
+                    },
+                    "move": {
+                        "enable": true,
+                        "speed": 2,
+                        "direction": "none",
+                        "random": false,
+                        "straight": false,
+                        "out_mode": "out",
+                        "bounce": false,
+                        "attract": {
+                            "enable": false,
+                            "rotateX": 600,
+                            "rotateY": 1200
+                        }
+                    }
+                },
+                "interactivity": {
+                    "detect_on": "canvas",
+                    "events": {
+                        "onhover": {
+                            "enable": true,
+                            "mode": "grab"
+                        },
+                        "onclick": {
+                            "enable": true,
+                            "mode": "push"
+                        },
+                        "resize": true
+                    },
+                    "modes": {
+                        "grab": {
+                            "distance": 140,
+                            "line_linked": {
+                                "opacity": 1
+                            }
+                        },
+                        "bubble": {
+                            "distance": 400,
+                            "size": 40,
+                            "duration": 2,
+                            "opacity": 8,
+                            "speed": 3
+                        },
+                        "repulse": {
+                            "distance": 200,
+                            "duration": 0.4
+                        },
+                        "push": {
+                            "particles_nb": 4
+                        },
+                        "remove": {
+                            "particles_nb": 2
+                        }
+                    }
+                },
+                "retina_detect": true
+            });
+        }
+    </script>
+</body>
+</html>
